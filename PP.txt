@@ -1,0 +1,55 @@
+# Privacy Policy
+
+**Last updated: September 12, 2026**
+
+This Privacy Policy explains how **ARCHIVIST: Tidy Up & Sort** and its associated Discord application handle user information.
+
+## 1. About the Game
+
+**ARCHIVIST: Tidy Up & Sort** is an offline single-player game developed by **hanpan_code**, also known as **donebypan**.
+
+The game does not require an account and does not provide online multiplayer, in-game communication, or user-generated content.
+
+## 2. Information We Collect
+
+We do not directly collect, store, sell, or share personal information from players.
+
+The game does not include analytics, advertising, tracking, telemetry, or third-party data collection services.
+
+The game itself does not send player data to external servers.
+
+## 3. Discord
+
+The game may provide a link to the official ARCHIVIST: Tidy Up & Sort Discord community.
+
+The associated Discord application is intended to connect the game with its official Discord community and may provide Discord Rich Presence functionality.
+
+We do not use the Discord application to independently collect or store personal information about users.
+
+Any information processed by Discord itself is subject to Discord's own Privacy Policy and terms.
+
+## 4. Steam and Other Platforms
+
+The game is distributed through Steam. Steam may independently collect and process information in accordance with Valve's policies and agreements.
+
+Any information collected by Steam, Unity, or the operating system as part of their own services is outside the control of the developer and is governed by the respective provider's policies.
+
+## 5. Third-Party Services
+
+The game does not use third-party analytics, advertising, tracking, or online game services.
+
+The only external services relevant to the game are Steam and Discord as described above.
+
+## 6. Changes to This Privacy Policy
+
+This Privacy Policy may be updated if the game's functionality or data practices change. The updated version will be published at the same location.
+
+## 7. Contact
+
+If you have questions about this Privacy Policy, you can contact:
+
+**[donebypan@gmail.com](mailto:donebypan@gmail.com)**
+
+---
+
+© 2026 hanpan_code / donebypan

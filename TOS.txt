@@ -1,0 +1,57 @@
+# Terms of Service
+
+**Last updated: September 12, 2026**
+
+These Terms of Service apply to **ARCHIVIST: Tidy Up & Sort** and its associated Discord application and community.
+
+## 1. Use of the Game
+
+ARCHIVIST: Tidy Up & Sort is an offline single-player game developed by **hanpan_code**, also known as **donebypan**.
+
+You may use the game for personal, non-commercial purposes in accordance with the terms of the platform through which you obtained it.
+
+## 2. Discord Community
+
+The game may provide access to an official ARCHIVIST: Tidy Up & Sort Discord community.
+
+Participation in the Discord community is subject to Discord's own Terms of Service and Community Guidelines, as well as any rules established for the community.
+
+The developer may moderate, modify, suspend, or discontinue the community or its features at any time.
+
+## 3. Discord Application
+
+The associated Discord application is used to connect ARCHIVIST: Tidy Up & Sort with its official Discord community and may provide features such as Discord Rich Presence.
+
+The application is not intended to provide online gameplay, user accounts, payments, or other online game services.
+
+## 4. Intellectual Property
+
+ARCHIVIST: Tidy Up & Sort, including its name, game content, artwork, code, and other original materials, is owned by or licensed to the developer unless otherwise stated.
+
+You may not reproduce, redistribute, sell, or commercially exploit the game's content without permission, except where permitted by applicable law or the platform's terms.
+
+## 5. Availability
+
+The game and associated Discord features are provided on an "as is" and "as available" basis.
+
+The developer may modify, update, suspend, or discontinue any part of the game or its associated services.
+
+## 6. Third-Party Services
+
+The game is distributed through Steam and may interact with Discord for community and Rich Presence functionality.
+
+Your use of Steam and Discord is also subject to their respective terms and policies.
+
+## 7. Changes to These Terms
+
+These Terms of Service may be updated when necessary, including when the game's functionality or associated services change. The updated version will be published at the same location.
+
+## 8. Contact
+
+If you have questions about these Terms of Service, you can contact:
+
+**[donebypan@gmail.com](mailto:donebypan@gmail.com)**
+
+---
+
+© 2026 hanpan_code / donebypan
